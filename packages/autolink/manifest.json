@@ -1,0 +1,9 @@
+{
+  "id": "autolink",
+  "name": "AutoLink",
+  "version": "0.0.1",
+  "minAppVersion": "1.5.0",
+  "description": "Privacy-first auto-linking with semantic suggestions and relationship classification",
+  "author": "Five Labs",
+  "isDesktopOnly": true
+}

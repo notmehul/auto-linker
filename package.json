@@ -1,0 +1,5 @@
+{
+  "name": "autolink-monorepo",
+  "private": true,
+  "workspaces": ["packages/*"]
+}

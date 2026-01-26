@@ -1,0 +1,16 @@
+{
+  "name": "autolink",
+  "version": "0.0.1",
+  "description": "Privacy-first auto-linking plugin for Obsidian",
+  "main": "main.js",
+  "scripts": {
+    "dev": "bun esbuild.config.mjs",
+    "build": "bun esbuild.config.mjs production"
+  },
+  "devDependencies": {
+    "obsidian": "^1.5.0",
+    "esbuild": "^0.20.0",
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
